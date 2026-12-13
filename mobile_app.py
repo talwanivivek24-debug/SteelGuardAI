@@ -62,7 +62,7 @@ def save_history(record):
 
 # ---------------- MODEL LOADING ----------------
 
-models = list((BASE_DIR / "weights").rglob("best.pt"))
+models = list(BASE_DIR.glob("best.pt"))
 
 if not models:
     st.error("Trained AI model not found. Check your runs folder.")
